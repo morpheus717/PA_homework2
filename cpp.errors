@@ -1,0 +1,17 @@
+./p3.cpp:24:  public: should be indented +1 space inside class Point  [whitespace/indent] [3]
+./p3.cpp:54:  public: should be indented +1 space inside class Log  [whitespace/indent] [3]
+./p3.cpp:84:  public: should be indented +1 space inside class State  [whitespace/indent] [3]
+./p3.cpp:139:  At least two spaces is best between code and comments  [whitespace/comments] [2]
+./p3.cpp:143:  Lines should be <= 80 characters long  [whitespace/line_length] [2]
+./p3.cpp:155:  Lines should be <= 80 characters long  [whitespace/line_length] [2]
+./p3.cpp:165:  Lines should be <= 80 characters long  [whitespace/line_length] [2]
+./p3.cpp:177:  Lines should be <= 80 characters long  [whitespace/line_length] [2]
+./p3.cpp:199:  Lines should be <= 80 characters long  [whitespace/line_length] [2]
+./p3.cpp:226:  Line ends in whitespace.  Consider deleting these extra spaces.  [whitespace/end_of_line] [4]
+./p3.cpp:260:  Lines should be <= 80 characters long  [whitespace/line_length] [2]
+./p3.cpp:271:  Redundant blank line at the end of a code block should be deleted.  [whitespace/blank_line] [3]
+./p3.cpp:272:  Could not find a newline character at the end of the file.  [whitespace/ending_newline] [5]
+Done processing ./p1.cpp
+Done processing ./p2.cpp
+Done processing ./p3.cpp
+Total errors found: 13
